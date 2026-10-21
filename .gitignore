@@ -1,0 +1,31 @@
+# Compiled Java Class Files
+*.class
+
+# Temporary and Runner Files
+tempCodeRunnerFile.java
+*.tmp
+*.log
+
+# IDE & Editor Directories
+.vscode/
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# Python caches and helper scripts
+__pycache__/
+*.py[cod]
+*.py
+
+# Word & PDF Documents, Images
+*.docx
+*.pdf
+*.png
+practicals/outputs/
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
